@@ -1,0 +1,9 @@
+# ignore data csv files and folders
+data/*.csv
+data/**/*.csv
+data/
+data_*.csv
+# ignore virtual environment folders
+venv/
+env/
+.env/
